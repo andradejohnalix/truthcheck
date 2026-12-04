@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Digital Media Literacy and Fact-Checking Illustration</title>
+  <desc id="heroDesc">A magnifying glass inspecting a digital news article with a verified checkmark and a warning alert.</desc>
+
+  <!-- Soft background card -->
+  <rect x="20" y="20" width="560" height="360" rx="20" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="2" />
+
+  <!-- Browser / News Article Window -->
+  <rect x="70" y="60" width="320" height="260" rx="12" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="3" />
+  <!-- Top bar of browser -->
+  <rect x="70" y="60" width="320" height="36" rx="12" fill="#1E3A8A" />
+  <rect x="70" y="84" width="320" height="12" fill="#1E3A8A" />
+  <!-- Browser dots -->
+  <circle cx="94" cy="78" r="5" fill="#F8FAFC" />
+  <circle cx="112" cy="78" r="5" fill="#D97706" />
+  <circle cx="130" cy="78" r="5" fill="#93C5FD" />
+
+  <!-- Article Headline & Lines -->
+  <rect x="95" y="115" width="220" height="18" rx="4" fill="#1E3A8A" />
+  <rect x="95" y="145" width="265" height="10" rx="4" fill="#CBD5E1" />
+  <rect x="95" y="165" width="245" height="10" rx="4" fill="#CBD5E1" />
+  <rect x="95" y="185" width="260" height="10" rx="4" fill="#CBD5E1" />
+
+  <!-- Highlighted suspicious claim box -->
+  <rect x="95" y="212" width="265" height="44" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="2" />
+  <rect x="108" y="225" width="180" height="8" rx="4" fill="#D97706" />
+  <rect x="108" y="240" width="140" height="8" rx="4" fill="#F59E0B" />
+
+  <!-- Bottom article lines -->
+  <rect x="95" y="274" width="210" height="10" rx="4" fill="#CBD5E1" />
+  <rect x="95" y="294" width="160" height="10" rx="4" fill="#CBD5E1" />
+
+  <!-- Magnifying Glass -->
+  <circle cx="385" cy="195" r="72" fill="#FFFFFF" fill-opacity="0.9" stroke="#1E3A8A" stroke-width="8" />
+  <circle cx="385" cy="195" r="58" fill="#EFF6FF" />
+  <!-- Magnifying Glass Handle -->
+  <line x1="436" y1="246" x2="505" y2="315" stroke="#1E3A8A" stroke-width="16" stroke-linecap="round" />
+
+  <!-- Checkmark inside Magnifying Glass -->
+  <path d="M358 195 L377 214 L415 174" fill="none" stroke="#1E3A8A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Warning Badge -->
+  <circle cx="485" cy="105" r="34" fill="#D97706" />
+  <text x="485" y="117" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="bold" fill="#FFFFFF">!</text>
+</svg>

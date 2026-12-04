@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-labelledby="flagsTitle flagsDesc">
+  <title id="flagsTitle">Five Red Flags of Fake News Diagram</title>
+  <desc id="flagsDesc">A visual checklist showing five warning signs of fake news: sensational headlines, suspicious URLs, missing author or date, manipulated images, and emotional manipulation.</desc>
+
+  <!-- Background -->
+  <rect x="10" y="10" width="580" height="320" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" />
+
+  <!-- Header Banner -->
+  <rect x="10" y="10" width="580" height="54" rx="16" fill="#1E3A8A" />
+  <rect x="10" y="42" width="580" height="22" fill="#1E3A8A" />
+  <text x="300" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">5 RED FLAGS TO WATCH FOR</text>
+
+  <!-- Flag 1 -->
+  <circle cx="65" cy="105" r="18" fill="#D97706" />
+  <text x="65" y="111" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">1</text>
+  <rect x="98" y="88" width="180" height="34" rx="8" fill="#FEF3C7" />
+  <text x="112" y="110" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A">Sensational Headlines</text>
+
+  <!-- Flag 2 -->
+  <circle cx="65" cy="165" r="18" fill="#D97706" />
+  <text x="65" y="171" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">2</text>
+  <rect x="98" y="148" width="180" height="34" rx="8" fill="#FEF3C7" />
+  <text x="112" y="170" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A">Suspicious URLs</text>
+
+  <!-- Flag 3 -->
+  <circle cx="65" cy="225" r="18" fill="#D97706" />
+  <text x="65" y="231" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">3</text>
+  <rect x="98" y="208" width="180" height="34" rx="8" fill="#FEF3C7" />
+  <text x="112" y="230" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A">No Author or Date</text>
+
+  <!-- Flag 4 -->
+  <circle cx="335" cy="135" r="18" fill="#D97706" />
+  <text x="335" y="141" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">4</text>
+  <rect x="368" y="118" width="195" height="34" rx="8" fill="#FEF3C7" />
+  <text x="382" y="140" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A">Manipulated Images</text>
+
+  <!-- Flag 5 -->
+  <circle cx="335" cy="195" r="18" fill="#D97706" />
+  <text x="335" y="201" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">5</text>
+  <rect x="368" y="178" width="195" height="34" rx="8" fill="#FEF3C7" />
+  <text x="382" y="200" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A">Emotional Manipulation</text>
+
+  <!-- Bottom Tip -->
+  <rect x="45" y="268" width="510" height="40" rx="8" fill="#EFF6FF" stroke="#1E3A8A" stroke-width="1.5" />
+  <text x="300" y="293" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A">Tip: If a post makes you angry or shocked, pause and verify it first!</text>
+</svg>
